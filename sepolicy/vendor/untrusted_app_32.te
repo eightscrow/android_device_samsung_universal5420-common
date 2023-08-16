@@ -12,7 +12,6 @@ allow untrusted_app_32 rootfs:dir read;
 allow untrusted_app_32 seapp_contexts_file:file r_file_perms;
 allow untrusted_app_32 sysfs:file r_file_perms;
 allow untrusted_app_32 userdebug_or_eng_prop:file r_file_perms;
-allow untrusted_app_32 vcsFPService_exec:file r_file_perms;
 allow untrusted_app_32 vendor_apex_file:file r_file_perms;
 allow untrusted_app_32 vendor_apex_metadata_file:file r_file_perms;
 allow untrusted_app_32 vendor_file:file r_file_perms;
