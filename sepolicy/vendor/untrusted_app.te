@@ -43,7 +43,6 @@ allow untrusted_app system_dlkm_file:dir r_dir_perms;
 allow untrusted_app tee_exec:file r_file_perms;
 allow untrusted_app unlabeled:dir r_dir_perms;
 allow untrusted_app userdebug_or_eng_prop:file r_file_perms;
-allow untrusted_app vcsFPService_exec:file r_file_perms;
 allow untrusted_app vendor_apex_file:dir r_dir_perms;
 allow untrusted_app vendor_apex_file:file r_file_perms;
 allow untrusted_app vendor_file:file rx_file_perms;
