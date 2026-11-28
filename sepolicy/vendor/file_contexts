@@ -55,7 +55,7 @@
 /dev/block/platform/dw_mmc\.0/by-name/CDMA-RADIO    u:object_r:cdmaradio_block_device:s0
 /dev/block/platform/dw_mmc\.0/by-name/EFS           u:object_r:efs_block_device:s0
 /dev/block/platform/dw_mmc\.0/by-name/HIDDEN        u:object_r:hidden_block_device:s0
-/dev/block/platform/dw_mmc\.0/by-name/OTA           u:object_r:ota_block_device:s0
+/dev/block/platform/dw_mmc\.0/by-name/OTA           u:object_r:misc_block_device:s0
 /dev/block/platform/dw_mmc\.0/by-name/PARAM         u:object_r:param_block_device:s0
 /dev/block/platform/dw_mmc\.0/by-name/PERSDATA      u:object_r:persdata_block_device:s0
 /dev/block/platform/dw_mmc\.0/by-name/RADIO         u:object_r:radio_block_device:s0
