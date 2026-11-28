@@ -197,6 +197,10 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/pixel \
     hardware/samsung
 
+# Storage
+PRODUCT_COPY_FILES += \
+    $(COMMON_PATH)/configs/init/init.universal5420.data-media.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.universal5420.data-media.rc
+
 # Trust HAL
 #PRODUCT_PACKAGES += \
 #    vendor.lineage.trust@1.0-service

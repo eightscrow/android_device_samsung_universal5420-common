@@ -1,0 +1,6 @@
+# TWRP creates /data/media/0 as root with its own label when it runs after
+# a data wipe and before Android's first boot. vold does not repair that
+# directory, so user storage fails to prepare and system_server stops.
+on post-fs-data
+    chown media_rw media_rw /data/media/0
+    restorecon /data/media/0
