@@ -1,0 +1,68 @@
+{
+  "Profiles": [
+    {
+      "Name": "LowIoPriority",
+      "Actions": []
+    },
+    {
+      "Name": "NormalIoPriority",
+      "Actions": []
+    },
+    {
+      "Name": "HighIoPriority",
+      "Actions": []
+    },
+    {
+      "Name": "MaxIoPriority",
+      "Actions": []
+    },
+    {
+      "Name": "ProcessCapacityLow",
+      "Actions": []
+    },
+    {
+      "Name": "ProcessCapacityNormal",
+      "Actions": []
+    },
+    {
+      "Name": "ProcessCapacityHigh",
+      "Actions": []
+    },
+    {
+      "Name": "ProcessCapacityHighWI",
+      "Actions": []
+    },
+    {
+      "Name": "ProcessCapacityMax",
+      "Actions": []
+    },
+    {
+      "Name": "ServiceCapacityLow",
+      "Actions": []
+    },
+    {
+      "Name": "ServiceCapacityRestricted",
+      "Actions": []
+    },
+    {
+      "Name": "CameraServiceCapacity",
+      "Actions": []
+    },
+    {
+      "Name": "SFMainPolicy",
+      "Actions": []
+    },
+    {
+      "Name": "SFRenderEnginePolicy",
+      "Actions": []
+    },
+    {
+      "Name": "CpuPolicySpread",
+      "Actions": []
+    },
+    {
+      "Name": "CpuPolicyPack",
+      "Actions": []
+    }
+  ]
+}
