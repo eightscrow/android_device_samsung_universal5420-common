@@ -140,4 +140,7 @@
 
     <!-- Feature flag to store TaskSnapshot in 16 bit pixel format to save memory. -->
     <bool name="config_use16BitTaskSnapshotPixelFormat">true</bool>
+
+    <!-- Let idle maintenance run during short charging periods -->
+    <integer name="config_jobSchedulerInactivityIdleThresholdOnStablePower">600000</integer>
 </resources>
