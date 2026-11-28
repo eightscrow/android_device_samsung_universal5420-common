@@ -83,6 +83,9 @@ TARGET_NO_RADIOIMAGE := true
 # Graphics
 BOARD_USES_EXYNOS5_COMMON_GRALLOC := true
 TARGET_ADDITIONAL_GRALLOC_10_USAGE_BITS := 0x2000
+# From API level 36 libui requires mapper 4 or newer unless legacy gralloc
+# is enabled; this gralloc is served through mapper 2.1.
+$(call soong_config_set_bool,libui,legacy_gralloc,true)
 
 # HIDL
 DEVICE_MANIFEST_FILE := $(COMMON_PATH)/manifest.xml
