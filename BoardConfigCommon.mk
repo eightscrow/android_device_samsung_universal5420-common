@@ -111,8 +111,8 @@ KERNEL_CC := CC=$(KERNEL_GCC_PATH)/real-arm-linux-androideabi-gcc
 # Keymaster
 BOARD_USES_TRUST_KEYMASTER := true
 
-# Legacy memfd
-TARGET_HAS_MEMFD_BACKPORT := true
+# memfd_create() is backported; skip the 3.17 kernel version check in ART
+$(call soong_config_set_bool,art_module,has_memfd_backport,true)
 
 # OTA: a non-A/B device. The build system assumes A/B when this is unset.
 AB_OTA_UPDATER := false
