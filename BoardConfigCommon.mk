@@ -37,9 +37,6 @@ BOARD_HAVE_BLUETOOTH := true
 BOARD_HAVE_BLUETOOTH_BCM := true
 $(call soong_config_set,brcm_libbt,custom_bt_config,:universal5420_libbt_vndcfg)
 
-# Camera
-TARGET_HAS_LEGACY_CAMERA_HAL1 := true
-
 # CPU
 TARGET_ARCH := arm
 TARGET_ARCH_VARIANT := armv7-a-neon
@@ -161,7 +158,6 @@ BOARD_USE_VIDEO_EXT_FOR_WFD_HDCP := false
 BOARD_USE_SINGLE_PLANE_IN_DRM := false
 
 # Scaler
-BOARD_USES_SCALER := true
 BOARD_USES_GSC_VIDEO := true
 BOARD_USES_ONLY_GSC0_GSC1 := true
 
