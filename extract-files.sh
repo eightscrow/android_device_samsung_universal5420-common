@@ -68,4 +68,12 @@ sed -i 's|system/app|vendor/app|g' $BLOB_ROOT/vendor/bin/mcDriverDaemon
 # Replace protobuf with vndk29 compat libs for specified libs
 "${PATCHELF}" --replace-needed libprotobuf-cpp-lite.so libprotobuf-cpp-lite-v29.so $BLOB_ROOT/vendor/lib/libMcClient.so
 
+# The vendor linker namespace has no libstdc++, and the vendor libui and
+# libbinder are not same-process HAL libraries. These blobs import no
+# symbol from any of them. patchelf 0.9 edits them, because newer
+# versions can leave the PHDR outside every LOAD segment.
+"$ANDROID_ROOT"/prebuilts/extract-tools/linux-x86/bin/patchelf-0_9 --remove-needed libstdc++.so --remove-needed libui.so --remove-needed libbinder.so $BLOB_ROOT/vendor/lib/egl/libGLES_mali.so
+"$ANDROID_ROOT"/prebuilts/extract-tools/linux-x86/bin/patchelf-0_9 --remove-needed libstdc++.so $BLOB_ROOT/vendor/lib/soundfx/liblvverx.so
+"$ANDROID_ROOT"/prebuilts/extract-tools/linux-x86/bin/patchelf-0_9 --remove-needed libstdc++.so $BLOB_ROOT/vendor/lib/soundfx/liblvvetx.so
+
 "${MY_DIR}/setup-makefiles.sh"
