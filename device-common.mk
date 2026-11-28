@@ -37,7 +37,7 @@ PRODUCT_PACKAGES += \
     audio.usb.default \
     tinymix \
     android.hardware.audio.service \
-    android.hardware.bluetooth.audio@2.0-impl \
+    android.hardware.bluetooth.audio-impl \
     audio.bluetooth.default \
     android.hardware.audio@7.0-impl \
     android.hardware.audio.effect@7.0-impl
