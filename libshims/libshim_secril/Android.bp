@@ -6,7 +6,13 @@
 cc_library_shared {
     name: "libshim_secril",
     proprietary: true,
-    srcs: ["mutexattr.c"],
-    shared_libs: ["libdl"],
+    srcs: [
+        "allowed_process.c",
+        "mutexattr.c",
+    ],
+    shared_libs: [
+        "libdl",
+        "liblog",
+    ],
     cflags: ["-Wall", "-Werror"],
 }
