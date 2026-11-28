@@ -73,6 +73,10 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.opengles.version=196609 \
     ro.hardware.egl=mali
 
+# ION
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.com.android.media.swcodec.ion.heapmask=1
+
 # Media
 PRODUCT_PROPERTY_OVERRIDES += \
     debug.stagefright.ccodec=0 \
