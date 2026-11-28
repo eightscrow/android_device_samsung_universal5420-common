@@ -53,7 +53,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 # BPF
 PRODUCT_PROPERTY_OVERRIDES += \
-    ro.kernel.ebpf.supported=false \
     bpf.progs_loaded=1
 
 # fastbootd
@@ -63,10 +62,8 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # Graphics
 PRODUCT_PROPERTY_OVERRIDES += \
     debug.hwc.winupdate=0 \
-    ro.bq.gpu_to_cpu_unsupported=1 \
     ro.surface_flinger.running_without_sync_framework = true \
     ro.surface_flinger.max_frame_buffer_acquired_buffers = 3 \
-    debug.sf.latch_unsignaled=1 \
     debug.renderengine.backend=threaded \
     ro.opengles.version=196609 \
     ro.hardware.egl=mali
