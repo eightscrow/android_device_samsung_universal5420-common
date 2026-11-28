@@ -87,6 +87,9 @@ TARGET_ADDITIONAL_GRALLOC_10_USAGE_BITS := 0x2000
 # HIDL
 DEVICE_MANIFEST_FILE := $(COMMON_PATH)/manifest.xml
 
+# ION
+$(call soong_config_set_bool,libion,legacy_impl,true)
+
 # Kernel
 TARGET_LINUX_KERNEL_VERSION := 3.4
 TARGET_KERNEL_SOURCE := kernel/samsung/exynos5420
