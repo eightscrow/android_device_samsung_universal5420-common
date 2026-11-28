@@ -74,9 +74,6 @@
       The default is false. -->
     <bool name="config_lidControlsSleep">true</bool>
 
-    <!-- The device supports freeform window management -->
-    <bool name="config_freeformWindowManagement">true</bool>
-
     <!-- Enable LockScreen rotation -->
     <bool name="config_enableLockScreenRotation">true</bool>
 
@@ -116,12 +113,6 @@
     <!-- Pinned pages stay locked in RAM: pin 6 MB of the home app rather
          than the 60 MB default. -->
     <integer name="config_pinnerHomePinBytes">6291456</integer>
-
-    <!-- The list of components which should be automatically disabled for a specific device. -->
-    <string-array name="config_deviceDisabledComponents" translatable="false">
-        <item>com.google.android.gms/com.google.android.gms.nearby.messages.service.NearbyMessagesService</item>
-        <item>com.google.android.gms/com.google.android.gms.nearby.discovery.service.DiscoveryService</item>
-    </string-array>
 
     <!-- If device supports corner radius on windows.
          This should be turned off on low-end devices to improve animation performance. -->
