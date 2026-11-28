@@ -79,14 +79,8 @@ PRODUCT_SYSTEM_PROPERTIES += \
 
 # Media
 PRODUCT_PROPERTY_OVERRIDES += \
-    debug.stagefright.ccodec=0 \
     media.stagefright.legacyencoder=true \
     media.stagefright.less-secure=true
-
-# Disable all stagefright for QPR3 - otherwise, there's no sound
-#    debug.stagefright.ccodec=0 \
-#    debug.stagefright.omx_default_rank=0 \
-#    debug.stagefright.omx_default_rank.sw-audio=1
 
 # Network
 # Define default initial receive window size in segments.
