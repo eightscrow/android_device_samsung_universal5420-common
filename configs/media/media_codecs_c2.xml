@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Parsed only for the Codec2 codec list, after the swcodec APEX list. -->
+<MediaCodecs>
+    <Settings>
+        <!-- Four Cortex-A15 cores: use the software codec limits for slow
+             CPUs, which cap the software video decoders and drop the
+             software HEVC and VP9 encoders. -->
+        <Variant name="slow-cpu" enabled="true" update="true" />
+    </Settings>
+    <Decoders>
+        <!-- The software AV1 decoders are too slow for this CPU. -->
+        <MediaCodec name="c2.android.av1-dav1d.decoder" type="video/av01" update="true" enabled="false" />
+        <MediaCodec name="c2.android.av1.decoder" type="video/av01" update="true" enabled="false" />
+    </Decoders>
+</MediaCodecs>
