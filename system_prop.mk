@@ -43,11 +43,15 @@ PRODUCT_PROPERTY_OVERRIDES += \
     bluetooth.profile.pbap.server.enabled?=true \
     bluetooth.profile.sap.server.enabled?=true
 
-PRODUCT_PROPERTY_OVERRIDES += \
+# Without a vendor partition, PRODUCT_PROPERTY_OVERRIDES also reach
+# vendor/build.prop, where vendor_init may not set system properties.
+PRODUCT_SYSTEM_PROPERTIES += \
     persist.bluetooth.disableabsvol=true
 
 # BPF
-PRODUCT_PROPERTY_OVERRIDES += \
+# The kernel has no eBPF. With this set, NetBpfLoad exits at once and
+# the waits of init and lmkd for the BPF loader pass.
+PRODUCT_SYSTEM_PROPERTIES += \
     bpf.progs_loaded=1
 
 # Dexopt
