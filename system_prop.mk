@@ -1,5 +1,6 @@
 #
 # Copyright (C) 2018 The LineageOS Project
+# Modified for chagalllte.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -54,6 +55,13 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # BPF
 PRODUCT_PROPERTY_OVERRIDES += \
     bpf.progs_loaded=1
+
+# Dexopt
+PRODUCT_PROPERTY_OVERRIDES += \
+    dalvik.vm.boot-dex2oat-threads=4 \
+    dalvik.vm.dex2oat-threads=2 \
+    dalvik.vm.background-dex2oat-threads=2 \
+    pm.dexopt.bg-dexopt.concurrency=2
 
 # fastbootd
 PRODUCT_PROPERTY_OVERRIDES += \
