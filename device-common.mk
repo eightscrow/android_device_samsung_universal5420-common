@@ -72,10 +72,6 @@ PRODUCT_NO_CAMERA := true
 PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/configs/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json
 
-# ConfigStore
-PRODUCT_PACKAGES += \
-    disable_configstore
-
 # IR
 #PRODUCT_PACKAGES += \
 #    android.hardware.ir@1.0-impl
@@ -149,11 +145,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.memtrack@1.0-impl \
     android.hardware.memtrack@1.0-service
-
-# Network
-PRODUCT_PACKAGES +=  \
-    InProcessNetworkStack \
-    com.android.tethering.inprocess
 
 # Permissions
 PRODUCT_COPY_FILES += \
@@ -229,11 +220,6 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/interfaces \
     hardware/google/pixel \
     hardware/samsung
-
-# Touch features
-#     vendor.lineage.touch@1.0-service.samsung
-PRODUCT_PACKAGES += \
-    vendor.lineage.touch@1.0
 
 # Trust HAL
 #PRODUCT_PACKAGES += \
