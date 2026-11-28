@@ -114,8 +114,9 @@
         <item>"/system/bin/surfaceflinger"</item>
     </string-array>
 
-    <!-- Should the pinner service pin the Home application? -->
-    <bool name="config_pinnerHomeApp">true</bool>
+    <!-- Pinned pages stay locked in RAM: pin 6 MB of the home app rather
+         than the 60 MB default. -->
+    <integer name="config_pinnerHomePinBytes">6291456</integer>
 
     <!-- The list of components which should be automatically disabled for a specific device. -->
     <string-array name="config_deviceDisabledComponents" translatable="false">
