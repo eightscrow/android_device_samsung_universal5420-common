@@ -166,7 +166,7 @@ BOARD_SEPOLICY_TEE_FLAVOR := mobicore
 include device/samsung_slsi/sepolicy/sepolicy.mk
 BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/vendor
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/private
-# For legacy HAL1 camera
+# The inherited vendor policy does not pass the platform neverallow rules
 SELINUX_IGNORE_NEVERALLOWS := true
 
 # Shims
