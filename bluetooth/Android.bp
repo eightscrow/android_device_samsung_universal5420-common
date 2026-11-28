@@ -1,0 +1,9 @@
+// SPDX-FileCopyrightText: 2026 eightscrow
+// SPDX-License-Identifier: Apache-2.0
+
+// The libbt-vendor configuration, read by hardware/broadcom/libbt through
+// the brcm_libbt custom_bt_config variable.
+filegroup {
+    name: "universal5420_libbt_vndcfg",
+    srcs: ["libbt_vndcfg.txt"],
+}

@@ -58,6 +58,9 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth@1.0-service \
     libbt-vendor
 
+PRODUCT_SOONG_NAMESPACES += \
+    hardware/broadcom/libbt
+
 # Camera
 #PRODUCT_PACKAGES += \
 #    android.hardware.camera.provider@2.4-impl.exynos5420 \

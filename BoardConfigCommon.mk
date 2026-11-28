@@ -35,8 +35,7 @@ BACKLIGHT_PATH := "/sys/class/backlight/panel/brightness"
 # Bluetooth
 BOARD_HAVE_BLUETOOTH := true
 BOARD_HAVE_BLUETOOTH_BCM := true
-BOARD_HAVE_SAMSUNG_BLUETOOTH := true
-BOARD_BLUEDROID_VENDOR_CONF := $(COMMON_PATH)/bluetooth/libbt_vndcfg.txt
+$(call soong_config_set,brcm_libbt,custom_bt_config,:universal5420_libbt_vndcfg)
 
 # Camera
 TARGET_HAS_LEGACY_CAMERA_HAL1 := true
