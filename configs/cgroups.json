@@ -1,0 +1,46 @@
+{
+  "Cgroups": [
+    {
+      "Controller": "blkio",
+      "Path": "/dev/blkio",
+      "Mode": "0775",
+      "UID": "system",
+      "GID": "system",
+      "Optional": true
+    },
+    {
+      "Controller": "cpuacct",
+      "Path": "/dev/cpuacct",
+      "Mode": "0755",
+      "UID": "system",
+      "GID": "system"
+    },
+    {
+      "Controller": "cpuset",
+      "Path": "/dev/cpuset",
+      "Mode": "0755",
+      "UID": "system",
+      "GID": "system",
+      "Optional": true
+    }
+  ],
+  "Cgroups2": {
+    "Path": "/dev/cpuacct",
+    "Mode": "0755",
+    "UID": "system",
+    "GID": "system",
+    "Optional": true,
+    "Controllers": [
+      {
+        "Controller": "freezer",
+        "Path": ".",
+        "Optional": true
+      },
+      {
+        "Controller": "memory",
+        "Path": ".",
+        "Optional": true
+      }
+    ]
+  }
+}

@@ -67,6 +67,10 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_NO_CAMERA := true
 
+# Cgroups
+PRODUCT_COPY_FILES += \
+    $(COMMON_PATH)/configs/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json
+
 # ConfigStore
 PRODUCT_PACKAGES += \
     disable_configstore
