@@ -188,12 +188,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/hardware/sensors/_hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/_hals.conf
 
-# Shims
-#    libshim_camera \
-
-PRODUCT_PACKAGES += \
-    libgutils
-
 # Shims Supercell
 SHIM_SUPERCELL_SDK := true
 ifeq ($(SHIM_SUPERCELL_SDK),true)
