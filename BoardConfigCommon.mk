@@ -169,11 +169,6 @@ SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/private
 # The inherited vendor policy does not pass the platform neverallow rules
 SELINUX_IGNORE_NEVERALLOWS := true
 
-# Shims
-#    /vendor/lib/libexynoscamera.so|/vendor/lib/libshim_camera.so
-TARGET_LD_SHIM_LIBS += \
-    /vendor/lib/egl/libGLES_mali.so|/vendor/lib/libgutils.so
-
 # Wifi
 BOARD_HAVE_SAMSUNG_WIFI          := true
 BOARD_WLAN_DEVICE                := bcmdhd
