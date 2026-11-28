@@ -45,3 +45,6 @@ allow vendor_init system_prop:property_service set;
 allow vendor_init default_prop:property_service set;
 allow vendor_init init_service_status_prop:property_service set;
 allow vendor_init media_userdir_file:dir { getattr setattr };
+
+allow vendor_init system_data_file:dir relabelfrom;
+allow vendor_init system_data_file:{ file fifo_file } { getattr relabelfrom };

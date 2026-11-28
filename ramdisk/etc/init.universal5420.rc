@@ -56,6 +56,16 @@ on post-fs-data
     # create camera directory
     mkdir /data/vendor/camera 0770 camera camera
 
+    # GPS
+    mkdir /data/system/gps 0771 system system
+    chown system system /data/system/gps
+    restorecon_recursive /data/system/gps
+    rm /data/system/gps/gps_started
+    rm /data/system/gps/glonass_started
+    rm /data/system/gps/beidou_started
+    rm /data/system/gps/smd_started
+    rm /data/system/gps/sv_cno.info
+
     # camera server uses files under this directory via a 
     # kernel module for the FIMC, trying chmod since chown 
     # not successful
@@ -340,13 +350,6 @@ on fs
     chmod 0660 /dev/ttySAC1
     chown root system /sys/class/sec/gps/GPS_PWR_EN/value
     chmod 0664 /sys/class/sec/gps/GPS_PWR_EN/value
-    mkdir /data/system/gps 0771 system system
-    chown system system /data/system/gps
-    rm /data/system/gps/gps_started
-    rm /data/system/gps/glonass_started
-    rm /data/system/gps/beidou_started
-    rm /data/system/gps/smd_started
-    rm /data/system/gps/sv_cno.info
 
 # GPS
 service gpsd /vendor/bin/gpsd -c /vendor/etc/gps.xml
