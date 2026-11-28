@@ -68,10 +68,6 @@ PRODUCT_NO_CAMERA := true
 PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/configs/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json
 
-# IR
-#PRODUCT_PACKAGES += \
-#    android.hardware.ir@1.0-impl
-
 # DRM
 PRODUCT_PACKAGES += \
     android.hardware.drm@1.0-impl \
@@ -170,10 +166,6 @@ PRODUCT_PACKAGES += \
     init.universal5420.usb.rc \
     init.universal5420.wifi.rc \
     ueventd.universal5420.rc
-
-# RenderScript
-#PRODUCT_PACKAGES += \
-#    android.hardware.renderscript@1.0-impl
 
 # SEC
 PRODUCT_PACKAGES += \
