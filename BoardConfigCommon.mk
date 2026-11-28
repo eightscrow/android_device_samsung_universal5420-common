@@ -118,6 +118,9 @@ BOARD_USES_TRUST_KEYMASTER := true
 # Legacy memfd
 TARGET_HAS_MEMFD_BACKPORT := true
 
+# OTA: a non-A/B device. The build system assumes A/B when this is unset.
+AB_OTA_UPDATER := false
+
 # Partitions
 BOARD_ROOT_EXTRA_FOLDERS := efs persist
 
