@@ -125,7 +125,7 @@ $(call soong_config_set_bool,art_module,has_memfd_backport,true)
 AB_OTA_UPDATER := false
 
 # Partitions
-BOARD_ROOT_EXTRA_FOLDERS := efs persist
+BOARD_ROOT_EXTRA_FOLDERS := efs metadata persist
 
 # Platform
 BOARD_VENDOR := samsung
