@@ -1,0 +1,12 @@
+//
+// SPDX-FileCopyrightText: 2026 eightscrow
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libshim_secril",
+    proprietary: true,
+    srcs: ["mutexattr.c"],
+    shared_libs: ["libdl"],
+    cflags: ["-Wall", "-Werror"],
+}
