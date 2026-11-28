@@ -65,7 +65,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
     debug.hwc.winupdate=0 \
     ro.surface_flinger.running_without_sync_framework = true \
     ro.surface_flinger.max_frame_buffer_acquired_buffers = 3 \
-    debug.renderengine.backend=threaded \
+    debug.renderengine.backend=skiaglthreaded \
     ro.opengles.version=196609 \
     ro.hardware.egl=mali
 
