@@ -19,12 +19,6 @@
             <Limit name="measured-frame-rate-1280x720" range="100-200" />
             <Limit name="measured-frame-rate-1920x1080" range="60-60" />
         </MediaCodec>
-        <MediaCodec name="OMX.Exynos.avc.dec.secure" type="video/avc" update="true" >
-            <Limit name="measured-frame-rate-320x240" range="500-700" />
-            <Limit name="measured-frame-rate-720x480" range="250-360" />
-            <Limit name="measured-frame-rate-1280x720" range="240-320" />
-            <Limit name="measured-frame-rate-1920x1080" range="120-150" />
-        </MediaCodec>
         <MediaCodec name="OMX.Exynos.vp8.dec" type="video/x-vnd.on2.vp8" update="true" >
             <Limit name="measured-frame-rate-320x180" range="800-1200" />
             <Limit name="measured-frame-rate-640x360" range="250-360" />
