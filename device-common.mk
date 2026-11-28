@@ -1,5 +1,6 @@
 #
 # Copyright (C) 2018 The LineageOS Project
+# Modified for chagalllte.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -66,6 +67,10 @@ PRODUCT_PACKAGES += \
 #    camera.universal5420
 
 PRODUCT_NO_CAMERA := true
+
+# Cgroups
+PRODUCT_COPY_FILES += \
+    $(COMMON_PATH)/configs/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json
 
 # ConfigStore
 PRODUCT_PACKAGES += \
