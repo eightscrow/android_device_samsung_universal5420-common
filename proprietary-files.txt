@@ -15,7 +15,7 @@ lib/libexynoscamera.so:vendor/lib/libexynoscamera.so
 lib/libvdis.so:vendor/lib/libvdis.so
 
 # Graphics - from A800SKSS1CTJ1
-vendor/lib/egl/libGLES_mali.so|e39818113e5c3aa5b2998be6ec1375a778701775
+vendor/lib/egl/libGLES_mali.so|e39818113e5c3aa5b2998be6ec1375a778701775|4041dcb4476609a1783d59ff2eb72b252337b4d5
 
 # Mobicore
 bin/mcDriverDaemon:vendor/bin/mcDriverDaemon
@@ -23,8 +23,8 @@ lib/libMcClient.so:vendor/lib/libMcClient.so
 lib/libMcRegistry.so:vendor/lib/libMcRegistry.so
 
 # NXP Noise Cancelling
-vendor/lib/liblvverx_3.25.00.so:vendor/lib/soundfx/liblvverx.so|575865ce767dd1ab576118ba47254799757a2a1b
-vendor/lib/liblvvetx_3.25.00.so:vendor/lib/soundfx/liblvvetx.so|a99afe8a6c44a9434284f9836976ab3ad2acbe91
+vendor/lib/liblvverx_3.25.00.so:vendor/lib/soundfx/liblvverx.so|575865ce767dd1ab576118ba47254799757a2a1b|79b9b3185e0ea1ed92adae3778a61a6e996215a4
+vendor/lib/liblvvetx_3.25.00.so:vendor/lib/soundfx/liblvvetx.so|a99afe8a6c44a9434284f9836976ab3ad2acbe91|032e9fabc38daded221e519e2f5a38236b689c7b
 
 # Samsung S5P Multi Format Codec V5/V6 firmware (Used by Widevine)
 vendor/firmware/mfc_fw.bin
