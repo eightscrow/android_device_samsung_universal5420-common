@@ -1,5 +1,6 @@
 #
 # Copyright (C) 2018 The LineageOS Project
+# Modified for chagalllte.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -93,9 +94,24 @@ DEVICE_MATRIX_FILE   := hardware/qcom-caf/common/compatibility_matrix.xml
 # Kernel
 TARGET_LINUX_KERNEL_VERSION := 3.4
 TARGET_KERNEL_SOURCE := kernel/samsung/exynos5420
-TARGET_KERNEL_ADDITIONAL_FLAGS := \
-    HOSTCFLAGS="-fuse-ld=lld -Wno-unused-command-line-argument"
 TARGET_KERNEL_CLANG_COMPILE := false
+
+# LineageOS 24.0 builds kernels with Clang only: give the 3.4 kernel its
+# GCC 4.9, called without its Python wrapper script, and Clang for the
+# host programs. KERNEL_CROSS_COMPILE reaches both the Kati kernel rules
+# and the Soong kernel headers rule, so it carries the host settings too:
+# the 3.4 kbuild links one-file host programs with HOSTCFLAGS alone, which
+# therefore hold the glibc 2.17 sysroot and the linker flags that
+# LineageOS passes in HOSTLDFLAGS.
+KERNEL_GCC_PATH := $(abspath prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9/bin)
+KERNEL_HOST_SYSROOT := $(abspath prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8/sysroot)
+KERNEL_HOST_TOOLS := $(abspath prebuilts/kernel-build-tools/linux-x86)
+KERNEL_CROSS_COMPILE := \
+    CROSS_COMPILE=$(KERNEL_GCC_PATH)/arm-linux-androideabi- \
+    HOSTCC=clang \
+    HOSTCXX=clang++ \
+    HOSTCFLAGS="--sysroot=$(KERNEL_HOST_SYSROOT) -I$(KERNEL_HOST_TOOLS)/include -fuse-ld=lld --rtlib=compiler-rt -L $(KERNEL_HOST_TOOLS)/lib64 -Wl,-rpath,$(KERNEL_HOST_TOOLS)/lib64 -Wno-unused-command-line-argument"
+KERNEL_CC := CC=$(KERNEL_GCC_PATH)/real-arm-linux-androideabi-gcc
 
 # Keymaster
 BOARD_USES_TRUST_KEYMASTER := true
