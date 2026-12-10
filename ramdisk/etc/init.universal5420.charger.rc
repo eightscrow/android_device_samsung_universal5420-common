@@ -1,0 +1,12 @@
+# The charger draws through /dev/graphics/fb0, which needs the graphics group.
+service vendor.charger /vendor/bin/hw/android.hardware.health-service.example --charger
+    override
+    class charger
+    seclabel u:r:charger_vendor:s0
+    user system
+    group system wakelock input graphics
+    capabilities SYS_BOOT
+    file /dev/kmsg w
+    file /sys/fs/pstore/console-ramoops-0 r
+    file /sys/fs/pstore/console-ramoops r
+    file /proc/last_kmsg r

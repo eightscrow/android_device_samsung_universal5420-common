@@ -158,6 +158,7 @@ PRODUCT_PACKAGES += \
     fstab.universal5420 \
     fstab.ramdisk \
     init.samsung.rc \
+    init.universal5420.charger.rc \
     init.universal5420.rc \
     init.recovery.universal5420.rc \
     init.universal5420.usb.rc \
