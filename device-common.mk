@@ -59,7 +59,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/broadcom/libbt
 
 # Camera
-PRODUCT_NO_CAMERA := true
+PRODUCT_NO_CAMERA ?= true
 
 # Cgroups
 PRODUCT_COPY_FILES += \
